@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.yngstaff.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ScreenAccessor",
+    "ChatHudAccessor",
+    "YngChatScreenMixin",
+    "PlayerNameTagMixin",
+    "FpvCameraMixin",
+    "FpvMouseLookMixin",
+    "FpvPlayerFreezeMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

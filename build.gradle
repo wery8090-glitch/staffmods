@@ -1,0 +1,61 @@
+plugins {
+    id 'fabric-loom' version '1.14.10'
+    id 'maven-publish'
+}
+
+def mcVersion = providers.gradleProperty('minecraft_version').getOrElse('1.21.11')
+def mappingsVersion = mcVersion == '1.21.11' ? '1.21.11+build.6' : (mcVersion == '1.21.4' ? '1.21.4+build.8' : '1.21.1+build.3')
+def fabricApiVersion = mcVersion == '1.21.11' ? '0.141.7+1.21.11' : (mcVersion == '1.21.4' ? '0.119.2+1.21.4' : '0.116.6+1.21.1')
+
+group = 'com.yngstaff'
+version = '1.2.0'
+base {
+    archivesName = "YNG-Staff-Client-${mcVersion}"
+}
+
+loom {
+    mods {
+        yngstaff {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${mcVersion}"
+    mappings "net.fabricmc:yarn:${mappingsVersion}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabricApiVersion}"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'minecraft_version', mcVersion
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version, 'minecraft_version': mcVersion
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifactId = 'yng-staff-client'
+            from components.java
+        }
+    }
+}

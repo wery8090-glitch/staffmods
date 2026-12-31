@@ -1,0 +1,13 @@
+{
+  "key.yngstaff.open_dashboard": "Open YNG ClickGUI",
+  "key.yngstaff.open_target_actions": "Open actions for targeted player",
+  "key.yngstaff.toggle_player_names": "Toggle player name tags",
+  "key.yngstaff.toggle_fpv": "Toggle YNG FPV camera",
+  "key.yngstaff.staff_command_1": "Staff command: Gamemode 3",
+  "key.yngstaff.staff_command_2": "Staff command: Vanish",
+  "key.yngstaff.staff_command_3": "Staff command: God",
+  "key.yngstaff.staff_command_4": "Staff command: Cmask",
+  "key.yngstaff.staff_command_5": "Staff command: Check stop",
+  "key.yngstaff.staff_command_6": "Staff command: Grim profile",
+  "category.yngstaff": "YNG Staff Client"
+}

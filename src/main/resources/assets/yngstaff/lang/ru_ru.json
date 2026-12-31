@@ -1,0 +1,13 @@
+{
+  "key.yngstaff.open_dashboard": "Открыть ClickGUI YNG",
+  "key.yngstaff.open_target_actions": "Действия для игрока под прицелом",
+  "key.yngstaff.toggle_player_names": "Вкл/выкл ники игроков",
+  "key.yngstaff.toggle_fpv": "Вкл/выкл FPV-камеру YNG",
+  "key.yngstaff.staff_command_1": "Команда стаффа: режим наблюдателя",
+  "key.yngstaff.staff_command_2": "Команда стаффа: vanish",
+  "key.yngstaff.staff_command_3": "Команда стаффа: god",
+  "key.yngstaff.staff_command_4": "Команда стаффа: cmask",
+  "key.yngstaff.staff_command_5": "Команда стаффа: check stop",
+  "key.yngstaff.staff_command_6": "Команда стаффа: grim profile",
+  "category.yngstaff": "YNG Staff Client"
+}

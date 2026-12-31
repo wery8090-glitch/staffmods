@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "yngstaff",
+  "version": "${version}",
+  "name": "YNG STAFF CLIENT",
+  "description": "YNG staff tools with a client-only FPV camera, ClickGUI, themes, and local music library.",
+  "authors": ["Pozetiv", "YNG Development"],
+  "contact": {
+    "homepage": "https://t.me/newgrim",
+    "sources": ""
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.yngstaff.client.YngStaffClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": ["yngstaff.mixins.json"]
+}
